@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="title" content="challenge project frontend mentor">
+  <meta name="description" content="creating newsletter sign up">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap" rel="stylesheet"> 
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+</head>
+<body>
+  <main>
+    <article>
+      <section class="section main">
+        <div class="container">
+          <div class="form-main">
+            <div class="form-image">
+              <figure class="img-box">
+                <img src="./assets/images/illustration-sign-up-mobile.svg" loading="lazy" alt="form image" class="img-cover img-mobile">
+                <img src="./assets/images/illustration-sign-up-desktop.svg" loading="lazy" alt="form image" class="img-cover img-desktop">
+              </figure>
+            </div>
+            <div class="form-content">
+              <h1 class="form-title">Stay updated!</h1>
+              <p class="form-text">Join 60,000+ product managers receiving monthly updates on:</p>
+              <ul class="form-feature">
+                <li class="feature-item">
+                  <img src="assets/images/icon-list.svg" alt="checkmark">
+                  <p>Product discovery and building what matters</p>
+                </li>
+                <li class="feature-item">
+                  <img src="assets/images/icon-list.svg" alt="checkmark">
+                  <p>Measuring to ensure updates are a success</p>
+                </li>
+                <li class="feature-item">
+                  <img src="assets/images/icon-list.svg" alt="checkmark">
+                  <p>And much more!</p>
+                </li>
+              </ul>
+            </div>
+            <form class="form" id="subscribe-form" method="POST">
+              <div class="form-wrapper">
+                <div class="label-wrapper">
+                  <label for="email" class="email-label">Email address</label>
+                  <span class="error-label" id="error-msg"></span>
+                </div>
+                <input class="input" type="email" id="email" name="email" placeholder="email@company.com" aria-label="email input" required autocomplete="off">
+              </div>
+              <button class="btn" id="subscribe-btn" type="submit" aria-label="subcribe button">Subscribe to monthly newsletter</button>
+            </form>
+          </div>
+        </div>
+        <div class="overlay" id="overlay"></div>
+      </section>
+      <section class="section pop-up">
+        <div class="container" id="pop-up">
+          <div class="message-box" aria-label="message box">
+            <figure class="img-box">
+              <img src="./assets/images/icon-success.svg" alt="checkmark" class="img-cover">
+            </figure>
+            <h2 class="message-title">Thanks for subscribing!</h2>
+            <p class="message-text">A confirmation email has been sent to<strong id="user-email"></strong>. Please open it and click the button inside to confirm your subscription.</p>
+            <button type="button" id="dismiss-btn" class="btn" aria-label="dismiss button">Dismiss message</button>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
